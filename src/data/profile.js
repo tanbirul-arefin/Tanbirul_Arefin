@@ -1,0 +1,107 @@
+export const profile = {
+  name: "Md. Tanbirul Arefin",
+  shortName: "Tanbirul",
+  role: "Java & Full-Stack Developer",
+  location: "Dhaka, Bangladesh",
+  email: "tanbirularefin67@gmail.com",
+  phone: "+8801791871581",
+  github: "https://github.com/tanbirul-arefin",
+  linkedin: "https://www.linkedin.com/in/md-tanbirul-arefin/",
+  avatar: "https://avatars.githubusercontent.com/u/255335492?v=4",
+  availability: "Open to internships & collaboration",
+  bio: "Computer Science & Engineering student focused on Java, Spring Boot and dependable web applications. I turn complex ideas into clean, responsive and practical digital products.",
+};
+
+export const stats = [
+  { value: "5+", label: "Freelance projects" },
+  { value: "3+", label: "Core stacks" },
+  { value: "100%", label: "Learning mindset" },
+];
+
+export const skills = [
+  { name: "Java", level: 92, group: "Backend" },
+  { name: "Spring Boot", level: 88, group: "Backend" },
+  { name: "React.js", level: 84, group: "Frontend" },
+  { name: "JavaScript", level: 86, group: "Frontend" },
+  { name: "HTML & CSS", level: 95, group: "Frontend" },
+  { name: "Tailwind CSS", level: 82, group: "Frontend" },
+  { name: "MySQL", level: 80, group: "Database" },
+  { name: "PostgreSQL", level: 72, group: "Database" },
+  { name: "Git & GitHub", level: 88, group: "Tools" },
+  { name: "Figma", level: 76, group: "Tools" },
+];
+
+export const projects = [
+  {
+    title: "ATTIRIC",
+    category: "E-commerce",
+    description: "A modern sports e-commerce experience with polished product presentation and responsive shopping flows.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    live: "https://attiric.netlify.app/",
+    github: "https://github.com/tanbirul-arefin/attiric-sport-website",
+  },
+  {
+    title: "Dream Event Planners",
+    category: "Event Website",
+    description: "A vibrant event-management website designed to showcase services and turn visitors into enquiries.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    live: "https://dream-event-planners.netlify.app/",
+    github: "https://github.com/tanbirul-arefin/dream-event-planners",
+  },
+  {
+    title: "Sazzad Hossen Portfolio",
+    category: "Client Portfolio",
+    description: "A clean, responsive portfolio created for a client to present their profile, work and contact information.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    live: "https://sazzad-hossen-noyon.netlify.app/",
+    github: "https://github.com/tanbirul-arefin/Md.-Sazzad-Hossen-portfolio",
+  },
+  {
+    title: "Alif Mahmud Portfolio",
+    category: "Client Portfolio",
+    description: "A fast and visually consistent personal website built for a professional portfolio and brand presence.",
+    tech: ["HTML", "CSS", "JavaScript"],
+    live: "https://alif-mahmud.netlify.app/",
+  },
+  {
+    title: "Spring Boot Projects",
+    category: "Backend",
+    description: "A growing collection of REST APIs, authentication, database and server-side experiments using Java and Spring.",
+    tech: ["Java", "Spring Boot", "MySQL"],
+    github: "https://github.com/tanbirul-arefin?tab=repositories",
+  },
+  {
+    title: "Learning Management System",
+    category: "Full-Stack",
+    description: "An education-focused system for organizing courses and digital learning experiences.",
+    tech: ["Java", "Spring Boot", "MySQL"],
+    github: "https://github.com/tanbirul-arefin/learning-management-system",
+  },
+];
+
+export const experience = [
+  {
+    role: "Freelance Web Developer",
+    company: "Independent",
+    period: "Present",
+    points: ["Built 5+ responsive websites for local clients.", "Implemented interactive interfaces and functional contact flows."],
+  },
+  {
+    role: "Technical Support Associate",
+    company: "Computer Programming Club / SBSF",
+    period: "Present",
+    points: ["Maintained accurate student records and digital archives.", "Prepared notices, reports and structured documentation."],
+  },
+  {
+    role: "Event Coordinator & PR Executive",
+    company: "Daffodil International University",
+    period: "Present",
+    points: ["Created campus event posters and presentation materials.", "Managed workshop coordination and public relations."],
+  },
+];
+
+export const education = [
+  { degree: "B.Sc. in Computer Science & Engineering", school: "Daffodil International University", period: "2024 - Present" },
+  { degree: "Diploma in Computer Technology", school: "Dhaka Polytechnic Institute", period: "2019 - 2023", detail: "CGPA 3.65" },
+  { degree: "Secondary School Certificate - Science", school: "Joypurhat Siddikia Kamel Model Madrasha", period: "2019", detail: "GPA 5.00" },
+];
