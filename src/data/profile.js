@@ -1,13 +1,13 @@
 export const profile = {
-  name: "Md. Tanbirul Arefin",
-  shortName: "Tanbirul",
+  name: "MD. TANBIRUL AREFIN",
+  shortName: "MD. TANBIRUL AREFIN",
   role: "Java & Full-Stack Developer",
   location: "Dhaka, Bangladesh",
   email: "tanbirularefin67@gmail.com",
   phone: "+8801791871581",
   github: "https://github.com/tanbirul-arefin",
   linkedin: "https://www.linkedin.com/in/md-tanbirul-arefin/",
-  avatar: "https://avatars.githubusercontent.com/u/255335492?v=4",
+  avatar: "/images/profile.png?v=2",
   availability: "Open to internships & collaboration",
   bio: "Computer Science & Engineering student focused on Java, Spring Boot and dependable web applications. I turn complex ideas into clean, responsive and practical digital products.",
 };
