@@ -18,11 +18,14 @@ export default function Skills() {
             <article className="skill-card reveal" style={{ "--delay": `${index * 45}ms` }} key={skill.name}>
               <div className="skill-card-head">
                 <span>{skill.group}</span>
-                <strong>{skill.level}%</strong>
+                <strong className="skill-level">
+                  <span className="skill-level-default">{skill.level}%</span>
+                  <span className="skill-level-hover">{Math.min(skill.level + 3, 100)}%</span>
+                </strong>
               </div>
               <h3>{skill.name}</h3>
               <div className="skill-track">
-                <span style={{ "--level": `${skill.level}%` }} />
+                <span style={{ "--level": `${skill.level}%`, "--hover-level": `${Math.min(skill.level + 3, 100)}%` }} />
               </div>
             </article>
           ))}

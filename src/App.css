@@ -32,7 +32,9 @@
 .availability { width:fit-content; display:flex; align-items:center; gap:9px; border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.72); margin-bottom:27px; padding:9px 13px; color:var(--green-dark); font-size:.78rem; font-weight:750; }
 .availability-dot { width:8px; height:8px; border-radius:50%; background:#65b78a; box-shadow:0 0 0 5px rgba(101,183,138,.12); }
 .hero h1 { max-width:700px; margin-bottom:24px; font-family:var(--serif); font-size:clamp(4.2rem,7.4vw,7.2rem); line-height:.82; letter-spacing:-.075em; font-weight:500; }
-.hero h1 span, .hero h1 strong { display:block; }
+.hero h1 > span, .hero h1 > strong { display:block; }
+.hero-name { width:max-content; max-width:100%; font-size:clamp(1.4rem,5.5vw,3.2rem); line-height:1; letter-spacing:-.055em; white-space:nowrap; animation:nameReveal 850ms 180ms both cubic-bezier(.2,.75,.25,1); }
+.hero-name-accent { display:inline-block; color:var(--green); text-shadow:1px 1px 0 #c9d9c2,2px 2px 0 #a8c2a8,3px 4px 8px rgba(31,80,56,.18); transform-origin:50% 100%; animation:surnameFlip 850ms 320ms both cubic-bezier(.2,.75,.25,1); }
 .hero h1 strong { margin-top:21px; color:var(--green); font-family:var(--sans); font-size:clamp(1.18rem,2.2vw,2.15rem); line-height:1.12; letter-spacing:-.035em; }
 .hero-bio { max-width:600px; color:var(--muted); font-size:clamp(1rem,1.4vw,1.14rem); line-height:1.75; }
 .hero-actions, .contact-actions { display:flex; align-items:center; gap:12px; margin-top:34px; }
@@ -63,13 +65,18 @@
 
 /* Skills cards */
 .skills { background:var(--white); }
-.skills-grid { display:grid; grid-template-columns:repeat(5,1fr); gap:12px; }
-.skill-card { min-height:180px; border:1px solid var(--line); border-radius:18px; background:#fafbf8; padding:18px; transition:transform 220ms ease,border-color 220ms ease,box-shadow 220ms ease; }
-.skill-card:hover { transform:translateY(-7px); border-color:#aab9a9; box-shadow:0 18px 40px rgba(39,70,50,.09); }
+.skills-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.skill-card { min-height:180px; border:1px solid var(--line); border-radius:18px; background:#fafbf8; padding:22px; }
 .skill-card-head { display:flex; align-items:center; justify-content:space-between; color:var(--muted); font-size:.7rem; font-weight:800; text-transform:uppercase; letter-spacing:.08em; }
+.skill-level { min-width:36px; display:grid; justify-items:end; }
+.skill-level span { grid-area:1/1; transition:opacity 180ms ease,transform 180ms ease; }
+.skill-level-hover { opacity:0; transform:translateY(4px); }
+.skill-card:hover .skill-level-default { opacity:0; transform:translateY(-4px); }
+.skill-card:hover .skill-level-hover { opacity:1; transform:translateY(0); }
 .skill-card h3 { margin:42px 0 19px; font-size:1.05rem; letter-spacing:-.025em; }
 .skill-track { height:5px; overflow:hidden; border-radius:999px; background:#e8ece5; }
-.skill-track span { width:var(--level); height:100%; display:block; border-radius:inherit; background:var(--green); transform-origin:left; animation:grow 1.2s 300ms both cubic-bezier(.2,.75,.25,1); }
+.skill-track span { width:var(--level); height:100%; display:block; border-radius:inherit; background:var(--green); transform-origin:left; animation:grow 1.2s 300ms both cubic-bezier(.2,.75,.25,1); transition:width 320ms ease,filter 320ms ease; }
+.skill-card:hover .skill-track span { width:var(--hover-level); filter:brightness(1.18); }
 
 /* Selected project cards */
 .projects { background:#edf1e8; }
@@ -134,6 +141,8 @@
 @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
 @keyframes orbit { to{transform:rotate(342deg)} }
 @keyframes grow { from{transform:scaleX(0)} to{transform:scaleX(1)} }
+@keyframes nameReveal { from{opacity:0;transform:translateY(14px);filter:blur(5px)} to{opacity:1;transform:translateY(0);filter:blur(0)} }
+@keyframes surnameFlip { 0%{opacity:0;transform:perspective(500px) rotateX(-65deg) translateY(10px)} 72%{opacity:1;transform:perspective(500px) rotateX(7deg)} 100%{opacity:1;transform:perspective(500px) rotateX(0)} }
 
 /* Tablet and mobile adaptations */
 @media (max-width:980px) {
@@ -143,7 +152,7 @@
   .portrait-frame { width:36vw; }
   .card-java { left:-28px; }
   .card-react { right:-20px; }
-  .skills-grid { grid-template-columns:repeat(3,1fr); }
+  .skills-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .experience-grid { gap:40px; }
   .education-column { padding-left:32px; }
 }

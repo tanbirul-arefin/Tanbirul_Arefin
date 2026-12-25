@@ -12,7 +12,9 @@ export default function Hero() {
           </div>
           <p className="eyebrow">Hello, I'm</p>
           <h1>
-            <span>{profile.name}</span>
+            <span className="hero-name">
+              MD. TANBIRUL <span className="hero-name-accent">AREFIN</span>
+            </span>
             <strong>{profile.role}</strong>
           </h1>
           <p className="hero-bio">{profile.bio}</p>
