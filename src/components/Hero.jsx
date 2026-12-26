@@ -22,8 +22,14 @@ export default function Hero() {
             <a className="button button-primary" href="#projects">
               Explore my work <span aria-hidden="true">↓</span>
             </a>
-            <a className="button button-secondary" href={`mailto:${profile.email}`}>
-              Send an email <span aria-hidden="true">↗</span>
+            <a
+              className="button button-secondary"
+              href={profile.whatsapp}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Chat with Tanbirul Arefin on WhatsApp"
+            >
+              WhatsApp <span aria-hidden="true">↗</span>
             </a>
           </div>
         </div>

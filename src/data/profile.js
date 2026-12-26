@@ -5,6 +5,7 @@ export const profile = {
   location: "Dhaka, Bangladesh",
   email: "tanbirularefin67@gmail.com",
   phone: "+8801791871581",
+  whatsapp: "https://wa.me/8801791871581",
   github: "https://github.com/tanbirul-arefin",
   linkedin: "https://www.linkedin.com/in/md-tanbirul-arefin/",
   avatar: "/images/profile.png?v=2",
