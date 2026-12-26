@@ -102,7 +102,7 @@ export const experience = [
 ];
 
 export const education = [
-  { degree: "B.Sc. in Computer Science & Engineering", school: "Daffodil International University", period: "2024 - Present" },
+  { degree: "B.Sc. in Computer Science & Engineering", school: "Daffodil International University", period: "2025 - Present" },
   { degree: "Diploma in Computer Technology", school: "Dhaka Polytechnic Institute", period: "2019 - 2023", detail: "CGPA 3.65" },
   { degree: "Secondary School Certificate - Science", school: "Joypurhat Siddikia Kamel Model Madrasha", period: "2019", detail: "GPA 5.00" },
 ];

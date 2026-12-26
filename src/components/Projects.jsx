@@ -53,6 +53,16 @@ export default function Projects() {
             </article>
           ))}
         </div>
+        <div className="projects-more">
+          <a
+            className="button button-primary"
+            href="https://github.com/tanbirul-arefin"
+            target="_blank"
+            rel="noreferrer"
+          >
+            See More Projects <span aria-hidden="true">↗</span>
+          </a>
+        </div>
       </div>
     </section>
   );
