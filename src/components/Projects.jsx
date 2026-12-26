@@ -22,14 +22,18 @@ export default function Projects() {
                 <span className="project-number">{String(index + 1).padStart(2, "0")}</span>
                 <span className="project-category">{project.category}</span>
               </div>
-              <div className="project-preview" aria-hidden="true">
-                <div className="preview-window">
-                  <div className="preview-bar"><i /><i /><i /></div>
-                  <div className="preview-content">
-                    <div className="preview-copy"><span /><span /><span /></div>
-                    <div className="preview-art"><b /></div>
+              <div className={`project-preview${project.cover ? " project-preview-cover" : ""}`}>
+                {project.cover ? (
+                  <img className="project-cover" src={project.cover} alt={`${project.title} homepage preview`} loading="lazy" />
+                ) : (
+                  <div className="preview-window" aria-hidden="true">
+                    <div className="preview-bar"><i /><i /><i /></div>
+                    <div className="preview-content">
+                      <div className="preview-copy"><span /><span /><span /></div>
+                      <div className="preview-art"><b /></div>
+                    </div>
                   </div>
-                </div>
+                )}
               </div>
               <div className="project-info">
                 <h3>{project.title}</h3>
@@ -40,7 +44,7 @@ export default function Projects() {
                 <div className="project-actions">
                   {project.live && (
                     <a href={project.live} target="_blank" rel="noreferrer">
-                      Live project <span aria-hidden="true">↗</span>
+                      Live Demo <span aria-hidden="true">↗</span>
                     </a>
                   )}
                   {project.github && (

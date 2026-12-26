@@ -104,6 +104,8 @@
 .project-number { color:var(--green); font-family:var(--serif); font-size:1.1rem; }
 .project-category { border-radius:999px; background:#edf4e5; padding:7px 10px; color:var(--green-dark); font-size:.68rem; font-weight:800; text-transform:uppercase; letter-spacing:.08em; }
 .project-preview { height:280px; display:grid; place-items:center; background:linear-gradient(145deg,rgba(216,239,167,.55),rgba(176,203,184,.2)),#dde6da; padding:34px 42px 0; }
+.project-preview-cover { padding:0; }
+.project-cover { width:100%; height:100%; object-fit:cover; object-position:top center; }
 .preview-window { width:100%; height:100%; overflow:hidden; border:8px solid rgba(255,255,255,.72); border-bottom:0; border-radius:14px 14px 0 0; background:#fefefb; box-shadow:0 18px 35px rgba(53,75,61,.14); transform:perspective(800px) rotateX(4deg); transition:transform 400ms ease; }
 .project-card:hover .preview-window { transform:perspective(800px) rotateX(0) translateY(-5px); }
 .preview-bar { height:30px; display:flex; align-items:center; gap:5px; border-bottom:1px solid #edf0ea; padding:0 10px; }
