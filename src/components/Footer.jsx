@@ -1,15 +1,31 @@
 import { profile } from "../data/profile";
 
-const currentYear = new Date().getFullYear();
+const currentYear = 2027;
 
 export default function Footer() {
   return (
     <footer className="footer">
       <div className="container footer-inner">
-        <a className="brand" href="#home" aria-label="Back to homepage">
-          <span className="brand-mark">TA</span>
-          <span className="brand-name">{profile.shortName}</span>
-        </a>
+        <div className="footer-brand">
+          <a
+            className="footer-logo"
+            href="https://t.me/+OcoWe8bKmbo4MmNl"
+            aria-label="Join the DANGER DOt. Telegram community"
+          >
+            <img src="/images/danger-dot-logo.png" alt="" />
+          </a>
+          <span className="footer-brand-copy">
+            <a
+              className="footer-brand-name"
+              href="https://t.me/+OcoWe8bKmbo4MmNl"
+            >
+              DANGER DOt.
+            </a>
+            <a className="footer-brand-role" href="#home">
+              CEO of MD. TANBIRUL AREFIN
+            </a>
+          </span>
+        </div>
         <p>© {currentYear} {profile.name}</p>
         <div className="footer-links">
           <a href={profile.github} target="_blank" rel="noreferrer">GitHub</a>

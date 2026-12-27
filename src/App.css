@@ -160,6 +160,15 @@
 .community-button:focus-visible { outline:2px solid var(--lime); outline-offset:3px; }
 .footer { background:var(--white); border-top:1px solid var(--line); }
 .footer-inner { min-height:120px; display:grid; grid-template-columns:1fr auto 1fr; align-items:center; }
+.footer-brand { display:flex; align-items:center; gap:9px; }
+.footer-brand-name { color:inherit; transition:color 180ms ease; }
+.footer-brand-name:hover { color:var(--green); }
+.footer-logo { position:relative; width:42px; height:42px; flex:0 0 auto; overflow:hidden; border-radius:12px; background:#0c1420; }
+.footer-logo img { position:absolute; top:-4px; left:50%; width:76px; max-width:none; height:76px; transform:translateX(-50%); }
+.footer-brand-copy { display:grid; gap:3px; }
+.footer-brand-name { font-size:1.08rem; font-weight:850; letter-spacing:-.03em; white-space:nowrap; }
+.footer-brand-role { color:var(--muted); font-size:.68rem; font-weight:700; transition:color 180ms ease; }
+.footer-brand-role:hover { color:var(--ink); text-decoration:underline; text-underline-offset:3px; }
 .footer-inner p { margin:0; color:var(--muted); font-size:.78rem; }
 .footer-links { display:flex; justify-content:flex-end; gap:20px; font-size:.78rem; font-weight:800; }
 
