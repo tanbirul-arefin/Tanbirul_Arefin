@@ -26,12 +26,12 @@ export default function Footer() {
             </a>
           </span>
         </div>
-        <p>© {currentYear} {profile.name}</p>
         <div className="footer-links">
           <a href={profile.github} target="_blank" rel="noreferrer">GitHub</a>
           <a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href={`mailto:${profile.email}`}>Email</a>
+          <a className="footer-email-link" href={`mailto:${profile.email}`}>Email</a>
         </div>
+        <p className="footer-copyright">© {currentYear} {profile.name}</p>
       </div>
     </footer>
   );

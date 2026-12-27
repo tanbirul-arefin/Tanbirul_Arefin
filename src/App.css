@@ -159,7 +159,7 @@
 .community-button:hover { transform:translateY(-2px); background:#e5f5c3; }
 .community-button:focus-visible { outline:2px solid var(--lime); outline-offset:3px; }
 .footer { background:var(--white); border-top:1px solid var(--line); }
-.footer-inner { min-height:120px; display:grid; grid-template-columns:1fr auto 1fr; align-items:center; }
+.footer-inner { min-height:120px; display:grid; grid-template-columns:1fr auto; grid-template-rows:1fr auto; align-items:center; gap:10px 32px; padding:16px 0; }
 .footer-brand { display:flex; align-items:center; gap:9px; }
 .footer-brand-name { color:inherit; transition:color 180ms ease; }
 .footer-brand-name:hover { color:var(--green); }
@@ -171,6 +171,7 @@
 .footer-brand-role:hover { color:var(--ink); text-decoration:underline; text-underline-offset:3px; }
 .footer-inner p { margin:0; color:var(--muted); font-size:.78rem; }
 .footer-links { display:flex; justify-content:flex-end; gap:20px; font-size:.78rem; font-weight:800; }
+.footer-copyright { grid-column:1 / -1; justify-self:center; text-align:center; }
 
 @keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
 @keyframes orbit { to{transform:rotate(342deg)} }
@@ -228,9 +229,16 @@
   .education-column { border-left:0; border-top:1px solid var(--line); padding-left:0; padding-top:48px; }
   .contact-card { min-height:420px; padding:52px 28px; }
   .contact-card h2 { font-size:clamp(3rem,14vw,5rem); }
-  .community-card { width:min(100%,280px); }
-  .footer-inner { grid-template-columns:1fr; gap:18px; justify-items:start; padding:28px 0; }
-  .footer-links { justify-content:flex-start; }
+  .community-card { width:100%; }
+  .footer-inner { grid-template-columns:minmax(0,1fr) auto; grid-template-rows:auto auto; gap:18px 10px; justify-items:stretch; padding:28px 0; }
+  .footer-brand { min-width:0; gap:7px; }
+  .footer-brand-copy { min-width:0; }
+  .footer-brand-name { font-size:.92rem; }
+  .footer-brand-role { font-size:.58rem; line-height:1.25; overflow-wrap:anywhere; }
+  .footer-logo { width:38px; height:38px; }
+  .footer-links { justify-content:flex-end; flex-wrap:nowrap; gap:clamp(6px,1.6vw,12px); font-size:clamp(.62rem,2.6vw,.78rem); white-space:nowrap; }
+  .footer-email-link { display:none; }
+  .footer-copyright { justify-self:center; }
 }
 
 @media (max-width:430px) {
