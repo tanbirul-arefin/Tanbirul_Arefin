@@ -40,8 +40,21 @@ export default function Navbar() {
           <a href="#skills" onClick={closeMenu}>Skills</a>
           <a href="#projects" onClick={closeMenu}>Projects</a>
           <a href="#experience" onClick={closeMenu}>Experience</a>
-          <a className="nav-contact" href="#contact" onClick={closeMenu}>
-            Let's talk
+          <a
+            className="nav-contact"
+            href="/CV/Tanbirul_Arefin_CV.pdf"
+            target="_blank"
+            rel="noreferrer"
+            onClick={closeMenu}
+          >
+            <span className="cv-label">
+              CV
+              <span className="cv-dots" aria-hidden="true">
+                <i />
+                <i />
+                <i />
+              </span>
+            </span>
             <span aria-hidden="true">↗</span>
           </a>
         </div>

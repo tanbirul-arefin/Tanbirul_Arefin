@@ -19,6 +19,8 @@ export const stats = [
   { value: "100%", label: "Learning mindset" },
 ];
 
+// skills add
+
 export const skills = [
   { name: "Java", level: 92, group: "Backend" },
   { name: "Spring Boot", level: 88, group: "Backend" },
@@ -61,11 +63,12 @@ export const projects = [
     github: "https://github.com/tanbirul-arefin/Md.-Sazzad-Hossen-portfolio",
   },
   {
-    title: "Alif Mahmud Portfolio",
+    title: "bikemart Portfolio",
     category: "Client Portfolio",
     description: "A fast and visually consistent personal website built for a professional portfolio and brand presence.",
     tech: ["HTML", "CSS", "JavaScript"],
-    live: "https://alif-mahmud.netlify.app/",
+    cover: "/images/bikemart-cover.png",
+    live: "https://bikemart.netlify.app",
   },
   {
     title: "Spring Boot Projects",
@@ -79,7 +82,9 @@ export const projects = [
     category: "Full-Stack",
     description: "An education-focused system for organizing courses and digital learning experiences.",
     tech: ["Java", "Spring Boot", "MySQL"],
+    cover: "/images/learning_management.PNG",
     github: "https://github.com/tanbirul-arefin/learning-management-system",
+    live: "https://dancing-tartufo-58d7c5.netlify.app/",
   },
 ];
 
