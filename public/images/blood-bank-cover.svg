@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="40" x2="1120" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff4f2"/>
+      <stop offset="1" stop-color="#f8dcd9"/>
+    </linearGradient>
+    <linearGradient id="red" x1="860" y1="150" x2="1040" y2="390" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f15b5b"/>
+      <stop offset="1" stop-color="#c62836"/>
+    </linearGradient>
+    <filter id="shadow" x="235" y="120" width="760" height="500" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="24" stdDeviation="25" flood-color="#7b2525" flood-opacity=".13"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="700" rx="34" fill="url(#bg)"/>
+  <circle cx="1050" cy="100" r="190" fill="#f7c8c4" opacity=".5"/>
+  <circle cx="125" cy="610" r="210" fill="#f4ceca" opacity=".5"/>
+  <g filter="url(#shadow)">
+    <rect x="270" y="145" width="660" height="420" rx="24" fill="#fff"/>
+    <path d="M294 145h612a24 24 0 0 1 24 24v48H270v-48a24 24 0 0 1 24-24Z" fill="#19252a"/>
+    <circle cx="300" cy="184" r="6" fill="#ff6b65"/>
+    <circle cx="322" cy="184" r="6" fill="#ffc66d"/>
+    <circle cx="344" cy="184" r="6" fill="#72d6a1"/>
+    <text x="375" y="191" fill="#fff" font-family="Arial,sans-serif" font-size="19" font-weight="700">BloodBond</text>
+    <rect x="297" y="242" width="414" height="280" rx="16" fill="#fff8f7"/>
+    <text x="326" y="286" fill="#24343a" font-family="Arial,sans-serif" font-size="24" font-weight="700">Find a blood donor</text>
+    <text x="326" y="316" fill="#748087" font-family="Arial,sans-serif" font-size="15">Every donation can save a life</text>
+    <rect x="326" y="342" width="356" height="54" rx="12" fill="#fff" stroke="#eadcda"/>
+    <text x="346" y="376" fill="#748087" font-family="Arial,sans-serif" font-size="16">Select blood group</text>
+    <path d="m651 364 8 8 8-8" stroke="#748087" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <rect x="326" y="416" width="74" height="44" rx="10" fill="#c62836"/>
+    <text x="345" y="445" fill="#fff" font-family="Arial,sans-serif" font-size="19" font-weight="700">A+</text>
+    <rect x="411" y="416" width="74" height="44" rx="10" fill="#fff" stroke="#eadcda"/>
+    <text x="431" y="445" fill="#5b6267" font-family="Arial,sans-serif" font-size="19" font-weight="700">B+</text>
+    <rect x="496" y="416" width="74" height="44" rx="10" fill="#fff" stroke="#eadcda"/>
+    <text x="516" y="445" fill="#5b6267" font-family="Arial,sans-serif" font-size="19" font-weight="700">O+</text>
+    <text x="326" y="495" fill="#c62836" font-family="Arial,sans-serif" font-size="15" font-weight="700">VIEW AVAILABLE DONORS</text>
+    <rect x="742" y="242" width="160" height="280" rx="16" fill="#fff7f6"/>
+    <circle cx="822" cy="327" r="58" fill="url(#red)"/>
+    <path d="M822 287c-14 20-26 34-26 49a26 26 0 0 0 52 0c0-15-12-29-26-49Z" fill="#fff"/>
+    <text x="782" y="423" fill="#24343a" font-family="Arial,sans-serif" font-size="16" font-weight="700">Donors nearby</text>
+    <text x="790" y="473" fill="#c62836" font-family="Arial,sans-serif" font-size="30" font-weight="700">24</text>
+    <text x="828" y="472" fill="#748087" font-family="Arial,sans-serif" font-size="14">ready to help</text>
+  </g>
+  <text x="600" y="640" text-anchor="middle" fill="#8e343b" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4">CONNECT DONORS. SAVE LIVES.</text>
+</svg>

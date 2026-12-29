@@ -86,6 +86,30 @@ export const projects = [
     github: "https://github.com/tanbirul-arefin/learning-management-system",
     live: "https://dancing-tartufo-58d7c5.netlify.app/",
   },
+  {
+    title: "Blood Bank Management System",
+    category: "Full-Stack",
+    description: "A blood donor network for managing donor profiles, blood-group availability, requests, and stock.",
+    tech: ["Java", "Spring Boot", "React"],
+    cover: "/images/blood-bank-cover.svg",
+    github: "https://github.com/tanbirul-arefin/BLOOD-DONETION",
+  },
+  {
+    title: "Quiz App",
+    category: "Education",
+    description: "An interactive quiz project for answering questions and testing knowledge.",
+    tech: ["Java", "Spring Boot"],
+    cover: "/images/quiz-app-cover.svg",
+    github: "https://github.com/tanbirul-arefin/quiz_app",
+  },
+  {
+    title: "The Marriage Ceremony",
+    category: "Event Website",
+    description: "An event-booking landing page showcasing a venue, packages, and client reviews.",
+    tech: ["HTML", "CSS", "Bootstrap"],
+    cover: "/images/marriage-ceremony-cover.png",
+    live: "https://peaceful-davinci-a5712c.netlify.app/",
+  },
 ];
 
 export const experience = [
